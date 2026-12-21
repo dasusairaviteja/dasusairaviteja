@@ -35,9 +35,9 @@
 
 | Commit contributions | Pull-request contributions | Issue contributions | Stars on owned public non-fork repositories |
 | :--- | :--- | :--- | :--- |
-| 102 | 16 | 0 | 4 |
+| 97 | 16 | 0 | 4 |
 
-Calendar period: 2025-12-21 to 2026-12-20. GitHub-visible contribution data; stars are a current total, not a yearly count. Updated 2026-12-20 14:41 UTC. Scheduled daily; last successful update remains visible if a refresh fails.
+Calendar period: 2025-12-21 to 2026-12-21. GitHub-visible contribution data; stars are a current total, not a yearly count. Updated 2026-12-21 18:00 UTC. Scheduled daily; last successful update remains visible if a refresh fails.
 
 </details>
 
